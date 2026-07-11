@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily News</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="topbar">
+        <span class="edition">Daily News</span>
+        <span class="date" id="currentDate"></span>
+      </div>
+      <div class="headline-row">
+        <div class="hero-copy">
+          <div class="eyebrow">Breaking • Live</div>
+          <h1>Welcome, buddy — Daily News is live with world headlines</h1>
+          <p class="lead">A bold, modern newsroom experience built around the latest global updates, covering diplomacy, business, technology, health, climate, sports, and culture.</p>
+        </div>
+        <div class="hero-actions">
+          <div class="ticker">Updated every minute • Global headlines • Live coverage</div>
+          <button id="alertButton">Breaking update</button>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#top-story">Top Story</a>
+        <a href="#world">World</a>
+        <a href="#conflicts">Conflicts</a>
+        <a href="#business">Business</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="grid-top" id="top-story">
+        <article class="feature-card">
+          <span class="section-label">Top Story</span>
+          <h2>NATO leaders gather for a critical security summit</h2>
+          <p>Leaders from NATO member nations have gathered in Ankara for one of the alliance’s most important meetings in recent years. Discussions are centered on collective defense, military spending, Ukraine support, cybersecurity, and AI in defense.</p>
+          <a href="#world" class="read-more">Read global coverage</a>
+        </article>
+
+        <aside class="side-cards">
+          <div class="card">
+            <span class="section-label">World</span>
+            <h3>Global tensions continue to rise</h3>
+            <p>Analysts say the decisions made this week could shape international security policy for years to come.</p>
+          </div>
+          <div class="card highlight-card">
+            <span class="section-label">Breaking</span>
+            <h3>Markets stay cautious ahead of key central bank decisions</h3>
+            <p>Inflation data and interest rate choices are expected to influence the weeks ahead across global markets.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-row" id="world">
+        <div class="section-header">
+          <h2>World News</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>NATO summit focuses on defense and Ukraine</h3>
+            <p>Several countries are expected to announce new defense investments and joint security initiatives during the summit.</p>
+          </article>
+          <article class="story-card">
+            <h3>Analysts warn of wider global instability</h3>
+            <p>Talks also cover cybersecurity, artificial intelligence in defense, and rising instability in Europe and the Middle East.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row special-report" id="special-report">
+        <div class="section-header">
+          <h2>Global Conflicts Special Report</h2>
+        </div>
+        <div class="special-report-card">
+          <p class="special-report-date">Updated: July 11, 2026</p>
+          <h3>Wars reshape global politics as casualties rise and diplomacy struggles</h3>
+          <p>The world’s major conflicts are now shaping international diplomacy, energy markets, defense spending, and humanitarian policy. From the U.S.–Iran crisis to the wars in Ukraine, Gaza, Sudan, and Myanmar, the stakes remain extremely high.</p>
+          <div class="special-report-list">
+            <div>
+              <strong>U.S.–Iran War:</strong> New U.S. strikes and Iranian retaliation keep tensions at a dangerous level.
+            </div>
+            <div>
+              <strong>Russia–Ukraine War:</strong> Drone and missile campaigns continue as both sides escalate pressure.
+            </div>
+            <div>
+              <strong>Israel–Hamas War:</strong> Humanitarian conditions in Gaza remain severe as fighting continues.
+            </div>
+            <div>
+              <strong>Sudan Civil War:</strong> One of the world’s worst humanitarian emergencies continues to worsen.
+            </div>
+            <div>
+              <strong>Myanmar Conflict:</strong> Civilian displacement and violence remain widespread.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-row" id="business">
+        <div class="section-header">
+          <h2>Business</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Global markets stay cautious ahead of inflation reports</h3>
+            <p>Investors are watching central bank decisions, currency moves, and commodity prices as the second half of 2026 approaches.</p>
+          </article>
+          <article class="story-card">
+            <h3>Technology, renewables, and manufacturing remain key growth sectors</h3>
+            <p>Experts believe those industries will drive future economic growth as trade and supply chains evolve.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="conflicts">
+        <div class="section-header">
+          <h2>Global Conflicts</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>U.S.–Iran war fears continue as military exchanges intensify</h3>
+            <p>The conflict remains one of the world’s most dangerous security crises, with U.S. strikes, Iranian retaliation, and talks through Oman and Qatar.</p>
+          </article>
+          <article class="story-card">
+            <h3>Russia–Ukraine war drags on with heavy fighting</h3>
+            <p>Fighting continues along multiple front lines as Western support for Ukraine and Russian pressure remain central to the conflict.</p>
+          </article>
+          <article class="story-card">
+            <h3>Israel–Hamas conflict deepens humanitarian crisis in Gaza</h3>
+            <p>Military operations continue as aid agencies warn of growing shortages of food, water, and medicine.</p>
+          </article>
+          <article class="story-card">
+            <h3>Cross-border tensions persist between Israel and Hezbollah</h3>
+            <p>Rocket launches and airstrikes continue to raise concerns about wider regional escalation.</p>
+          </article>
+          <article class="story-card">
+            <h3>Sudan civil war drives one of the world’s worst humanitarian emergencies</h3>
+            <p>Millions remain displaced as the military and RSF continue fighting across the country.</p>
+          </article>
+          <article class="story-card">
+            <h3>Myanmar conflict continues as civilian displacement rises</h3>
+            <p>Clashes between the military government and resistance forces remain active nationwide.</p>
+          </article>
+          <article class="story-card">
+            <h3>Violence continues in eastern Congo amid armed group activity</h3>
+            <p>Civilians continue fleeing their homes as regional and international efforts seek long-term security solutions.</p>
+          </article>
+          <article class="story-card">
+            <h3>Yemen truce remains fragile despite localized clashes</h3>
+            <p>Millions remain dependent on humanitarian aid as insecurity and health challenges persist.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="technology">
+        <div class="section-header">
+          <h2>Technology</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Artificial intelligence continues to reshape industries</h3>
+            <p>Companies are investing heavily in AI-powered software, automation, robotics, and healthcare systems.</p>
+          </article>
+          <article class="story-card">
+            <h3>Governments introduce new AI regulations</h3>
+            <p>Officials are balancing innovation with privacy and security concerns as the technology expands worldwide.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="health">
+        <div class="section-header">
+          <h2>Health</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Health experts renew calls for stronger disease prevention</h3>
+            <p>Medical organizations are urging governments to expand public health programs and invest in early detection and research.</p>
+          </article>
+          <article class="story-card">
+            <h3>AI-assisted diagnosis improves patient care</h3>
+            <p>Advances in biotechnology and smarter diagnostics are helping address major global health challenges.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="climate">
+        <div class="section-header">
+          <h2>Climate</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Scientists warn of extreme summer heat in parts of Asia</h3>
+            <p>Researchers say unusually high temperatures could increase electricity demand, drought risk, and heat-related health concerns.</p>
+          </article>
+          <article class="story-card">
+            <h3>Climate adaptation remains a global priority</h3>
+            <p>Experts continue to emphasize both adaptation strategies and emissions reduction efforts worldwide.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="sports">
+        <div class="section-header">
+          <h2>Sports</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>World Cup quarterfinals draw global attention</h3>
+            <p>Spain has already secured a semifinal berth after defeating Belgium, while England prepares for a major clash against Norway.</p>
+          </article>
+          <article class="story-card">
+            <h3>Coaches focus on player fitness in extreme heat</h3>
+            <p>Summer temperatures are shaping preparations and expectations as the tournament reaches its decisive stage.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="entertainment">
+        <div class="section-header">
+          <h2>Entertainment</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Busy summer of films, concerts, and celebrity events</h3>
+            <p>Major studios and streaming platforms are pushing fresh releases while music stars perform across major cities.</p>
+          </article>
+          <article class="story-card">
+            <h3>Social media keeps celebrity moments in the spotlight</h3>
+            <p>Appearances at film festivals and sporting events remain major talking points online.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="science">
+        <div class="section-header">
+          <h2>Science &amp; Space</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Researchers push forward in AI, climate science, and medicine</h3>
+            <p>Institutions around the world are making progress across interdisciplinary research programs.</p>
+          </article>
+          <article class="story-card">
+            <h3>Space agencies expand plans for lunar and deep-space missions</h3>
+            <p>International partnerships are expected to play a major role in future exploration efforts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-row" id="education">
+        <div class="section-header">
+          <h2>Education</h2>
+        </div>
+        <div class="story-grid">
+          <article class="story-card">
+            <h3>Students encouraged to follow global current affairs</h3>
+            <p>Schools are increasingly integrating current events, technology, and digital literacy into learning.</p>
+          </article>
+          <article class="story-card">
+            <h3>Critical thinking and global awareness are becoming essential skills</h3>
+            <p>Education experts say staying informed helps students prepare for a rapidly changing future.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>>
