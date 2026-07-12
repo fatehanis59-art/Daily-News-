@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily News Article</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="article-page">
+    <main class="article-shell">
+      <section class="article-header">
+        <div class="article-date" id="articleSection"></div>
+        <h1 id="articleTitle">Daily News</h1>
+        <p class="article-summary" id="articleSummary"></p>
+        <button id="backToMainButton" class="modal-action" style="margin-top: 16px;">Back to main news</button>
+      </section>
+
+      <section class="article-body">
+        <article class="article-content">
+          <p>The story is developing. More details will appear here as the newsroom updates this report.</p>
+          <p>Tap back to the main page to explore more headlines and follow the latest global developments.</p>
+        </article>
+
+        <aside class="article-sidebar">
+          <h2>Related coverage</h2>
+          <div class="related-item">
+            <strong>Global conflicts</strong>
+            Tensions continue to rise across Europe and the Middle East.
+          </div>
+          <div class="related-item">
+            <strong>Business</strong>
+            Markets remain sensitive to political and energy developments.
+          </div>
+          <div class="related-item">
+            <strong>World</strong>
+            Diplomatic efforts and military actions are unfolding in parallel.
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      const title = params.get('title') || 'Daily News';
+      const summary = params.get('summary') || 'A developing story from the newsroom.';
+      const section = params.get('section') || 'Daily News';
+
+      document.title = title;
+      document.getElementById('articleTitle').textContent = title;
+      document.getElementById('articleSummary').textContent = summary;
+      document.getElementById('articleSection').textContent = section;
+
+      const backButton = document.getElementById('backToMainButton');
+      backButton?.addEventListener('click', () => {
+        if (window.opener && !window.opener.closed) {
+          window.opener.focus();
+          window.close();
+        } else {
+          window.location.href = 'index.html';
+        }
+      });
+    </script>
+  </body>
+</html>
